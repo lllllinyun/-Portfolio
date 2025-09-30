@@ -1,0 +1,278 @@
+/* 全域 */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Noto+Sans+TC:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-size: 16px;
+    font-family: "DM Serif Display", "Noto Sans", sans-serif;
+
+}
+
+#banner {
+    padding: 45px 20px;
+    width: 100%;
+    height: 500px;
+    background: url('../images/phone/Banner.png') no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom-left-radius: 150px;
+    background-position: left bottom;
+
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 18px;
+    border-radius: 40px;
+}
+
+
+
+.hero-title {
+    font-size: 2.2rem;
+    font-family: "DM Serif Display", sans-serif;
+
+
+}
+
+.container p {
+    font-size: 1rem;
+    letter-spacing: 0.8px;
+    line-height: 1.2;
+    margin: 20px auto;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.get_started {
+    background-color: #292F36;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    padding: 26px 48px;
+    border-radius: 18px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.get_started i {
+    color: #CDA274;
+    padding-left: 10px;
+
+}
+
+
+
+/* =============================
+    　　Articles & News
+==============================*/
+
+#news {
+    padding-top: 80px;
+}
+
+
+.title-group {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 2rem;
+    letter-spacing: .125rem;
+    margin-bottom: 20px;
+
+}
+
+.sub-title {
+    font-size: 1rem;
+    letter-spacing: .0625rem;
+    width: 80%;
+
+}
+
+/* article-list */
+.article-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.article-item {
+    width: 100%;
+    max-width: 380px;
+    border-radius: 60px;
+    padding: 20px 20px 30px 20px;
+    border: 1px solid #E7E7E7;
+    margin-bottom: 30px;
+    transition: all 0.4s ease-in;
+}
+
+.article-item a {
+    text-decoration: none;
+    color: #292F36;
+}
+
+.pic-frame {
+    width: 100%;
+    margin-bottom: 30px;
+    position: relative
+}
+
+
+.pic {
+    border-radius: 40px;
+    width: 100%;
+    overflow: hidden;
+
+}
+
+.article-title {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.link-group {
+    width: 100%;
+    margin: 10px 0;
+    margin-right: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.date {
+    font-family: "Noto Sans",
+        sans-serif;
+    color: #4D5053;
+    font-size: 1rem;
+}
+
+.read {
+
+    background-color: #F4F0EC;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.4s;
+}
+
+
+.tag {
+    background-color: #FFFFFF;
+    border-radius: 10px 10px 10px 0px;
+    padding: 6px;
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    font-family: "Noto Sans",
+        sans-serif;
+    color: #4D5053;
+    font-size: 1rem;
+
+}
+
+
+
+@media screen and (min-width: 481px) {
+
+    /* 平板 */
+    #banner {
+        padding: 20px 20px;
+        height: 400px;
+        background: url('../images/tablet/Banner.png') no-repeat;
+        background-size: cover;
+        border-bottom-left-radius: 360px;
+    }
+
+    #banner .container {
+        background-color: transparent;
+        width: 60%;
+        padding: 30px;
+        margin-left: 150px;
+    }
+
+    .hero-title {
+        font-size: 50px;
+
+
+    }
+
+    .sub-title {
+        width: 70%;
+
+    }
+
+    .article-list {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+}
+
+@media screen and (min-width: 835px) {
+
+    /* 電腦 */
+    #banner {
+        height: 950px;
+        background: url('../images/Banner.jpg') no-repeat;
+        background-size: cover;
+        border-bottom-left-radius: 360px;
+    }
+
+    #banner .container {
+        background-color: transparent;
+        width: 38%;
+        padding: 30px;
+        margin-left: 150px;
+    }
+
+    .hero-title {
+        font-size: 85px;
+
+
+    }
+
+    .container {
+        width: 66%;
+    }
+
+    .sub-title {
+        width: 50%;
+
+    }
+
+    .article-list {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+    }
+
+    .article-item:hover {
+        background-color: #F4F0EC;
+    }
+
+    .read:hover {
+
+        background-color: #FFFFFF
+    }
+}
